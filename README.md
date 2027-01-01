@@ -35,12 +35,15 @@ Third-year **B.Tech in Artificial Intelligence & Data Science** student at **San
 
 ## ⚡ Tech Stack
 
-| Domain | What I build with |
+| Domain | What I Do |
 |---|---|
-| **Machine Learning & Data** | Python · Pandas · NumPy · Scikit-learn · Matplotlib · Power BI · Excel |
-| **Computer Vision** | OpenCV · MediaPipe |
-| **Software Development** | Java · C · C++ · JavaScript · HTML5 · CSS3 · Node.js · Express.js |
-| **Databases & Tools** | SQL · MySQL · MongoDB · Git · GitHub · Docker (basics) · Linux · VS Code · Postman |
+| **Machine Learning & Data Science** | Predictive models, classification, churn analysis with Python, Pandas, NumPy, Scikit-learn, Matplotlib |
+| **AI & LLM Systems** | LLM post-training, data preparation and evaluation from my Ethara AI internship |
+| **Computer Vision** | Hand tracking and image-based systems with OpenCV and MediaPipe |
+| **Software Development** | Web and backend development with Java, C, C++, JavaScript, HTML5, CSS3, Node.js, Express.js |
+| **Data Analytics & Visualisation** | Power BI, Excel, SQL-based analysis and dashboards |
+| **Databases** | MySQL and MongoDB for application and analytics data |
+| **Tools & Platforms** | Git, GitHub, Docker (basics), Linux, VS Code, Postman |
 
 ## 🚀 Featured Projects
 
